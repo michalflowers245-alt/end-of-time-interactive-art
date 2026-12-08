@@ -1,0 +1,31 @@
+{
+  "project": "end-of-time-interactive-art",
+  "version": "1.0.0",
+  "built_date": "2026-12-08",
+  "build_command": "npm run build",
+  "archive": "end-of-time-interactive-art-v1.0.0-web.zip",
+  "archive_bytes": 179997,
+  "archive_sha256": "39a6e3cbbcb9933cec68feab9339a16465275e95651e225f7db0d6bccad0b4f5",
+  "site_files": {
+    "THREE-LICENSE.txt": {
+      "bytes": 1081,
+      "sha256": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc"
+    },
+    "assets/index-CBus9f-1.js": {
+      "bytes": 658689,
+      "sha256": "fa31a1a9cfcdb973a48dc970b63288340d41e76281bfa3377704e725f73979fa"
+    },
+    "assets/index-CPs4A8Y3.css": {
+      "bytes": 16069,
+      "sha256": "3a2dfa43441fdd381128347a57e871e4f4694e01e8928cad7ac8831215a2d775"
+    },
+    "favicon.svg": {
+      "bytes": 315,
+      "sha256": "9bc0fa0aa8900b299e9278937a4f540d208c0f5576b2454b7692df45fc10201f"
+    },
+    "index.html": {
+      "bytes": 7726,
+      "sha256": "f3de3a15df17cb7dfb70923225a5812ebc3dbeca9366a2b210ad35b1006ac98d"
+    }
+  }
+}

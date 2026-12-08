@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#080a0c" />
+  <meta name="description" content="时间的尽头。一件关于消逝、记忆与重生的实时三维艺术作品。旋转宇宙，逆转时间，寻找最后的回声。" />
+  <title>时间的尽头 — THE END OF TIME</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <div id="universe" aria-label="可拖动旋转的宇宙遗迹" role="region" tabindex="0"></div>
+  <div class="cinema-vignette" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+  <div id="loading" role="status"><span class="loader-orbit"></span><span>正在捕捉最后一束光</span><span class="mono">ESTABLISHING CONTACT</span></div>
+  <div id="fallback" hidden><span class="eyebrow">SIGNAL LOST</span><h1>这束光，尚未抵达。</h1><p id="fallback-reason">当前浏览器无法启动 WebGL 2。请使用开启硬件加速的新版 Chrome、Safari 或 Edge。</p><button onclick="location.reload()">重新连接 ↗</button></div>
+  <div class="interface" id="interface">
+    <header class="topbar">
+      <a class="brand" href="#" id="home" aria-label="回到初始视角"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="13"/><ellipse cx="22" cy="22" rx="21" ry="6" transform="rotate(-35 22 22)"/><circle cx="22" cy="22" r="2" class="filled"/></svg><span>终末观测站<small>THE LAST OBSERVATORY</small></span></a>
+      <div class="top-meta mono"><span class="signal-dot"></span>信号仍在 <span class="meta-line"></span> NO. 001 / ∞</div>
+      <nav class="top-actions" aria-label="作品工具">
+        <button id="about" class="text-button">关于作品 <span>↗</span></button>
+        <button id="sound" class="icon-button" aria-label="开启声音" aria-pressed="false" title="开启环境声音"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10v4h4l5 4V6l-5 4H3z"/><path class="sound-wave" d="M16 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/><path class="sound-off" d="m16 9 6 6m0-6-6 6"/></svg></button>
+        <button id="fullscreen" class="icon-button" aria-label="进入全屏" title="全屏"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg></button>
+      </nav>
+    </header>
+    <main class="intro" id="intro">
+      <div class="eyebrow intro-kicker"><span></span> 一场关于永恒的短暂旅行</div>
+      <h1>时间的尽头</h1>
+      <div class="english-title" aria-hidden="true">The End<br> of <em>Time.</em></div>
+      <p class="intro-copy">当最后一颗恒星熄灭，<br>时间，是否还会流动？</p>
+      <button class="explore-button" id="explore"><span>进入深空</span><span class="round-arrow">↗</span></button>
+      <div class="intro-foot mono">拖动探索 · 滚轮靠近 · 点击星核唤起回声</div>
+    </main>
+    <aside class="scene-caption" aria-label="场景说明"><span class="caption-cross">+</span><span class="mono">OBJECT 001</span><span>永恒之环</span><small>光消失以后，记忆仍有形状。</small></aside>
+    <div class="explore-toolbar" id="explore-toolbar" hidden><span class="eyebrow">自由观测模式</span><button id="return-home" class="text-button">返回构图 ↙</button></div>
+    <div id="markers" class="markers" aria-label="记忆碎片"><button class="relic-marker" data-relic="0" aria-label="探索记忆碎片一：最后的钟摆"><span class="marker-ring">01</span><span class="marker-label">最后的钟摆</span></button><button class="relic-marker" data-relic="1" aria-label="探索记忆碎片二：无声的档案"><span class="marker-ring">02</span><span class="marker-label">无声的档案</span></button><button class="relic-marker" data-relic="2" aria-label="探索记忆碎片三：第一束光"><span class="marker-ring">03</span><span class="marker-label">第一束光</span></button></div>
+    <div class="side-coordinates mono" aria-hidden="true"><span>∞</span><i></i><span>BEYOND THE LAST SECOND</span></div>
+    <footer class="console">
+      <div class="console-top"><button class="memory-count" id="memories"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 8 9-8 9-8-9zM4 12h16M12 3v18"/></svg><span>记忆碎片</span><span class="mono" id="memory-count">00 / 03</span></button><p id="epoch-caption">万物归于寂静，只有光还记得来路。</p><button id="rebirth" class="rebirth-button"><span class="rebirth-symbol">✳</span>让宇宙重生 <span class="mono">↗</span></button></div>
+      <div class="timeline-row"><div class="playback"><button id="reverse" class="icon-button" aria-label="倒流时间" aria-pressed="false" title="倒流时间"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m11 6-8 6 8 6zm10 0-8 6 8 6z"/></svg></button><button id="pause" class="icon-button" aria-label="暂停时间" aria-pressed="false" title="暂停时间 · 空格"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="pause-symbol" d="M8 5v14M16 5v14"/><path class="play-symbol" d="m8 5 11 7-11 7z"/></svg></button><output id="rate" class="mono" aria-live="polite">1.0 ×</output></div><div class="timeline"><label class="sr-only" for="epoch">宇宙演化时刻</label><input type="range" id="epoch" min="0" max="100" value="38" step="0.1" aria-valuetext="余晖，38%"/><div class="timeline-labels"><button data-epoch="8">01 <span>诞生</span></button><button data-epoch="38" class="active">02 <span>余晖</span></button><button data-epoch="92">03 <span>尽头</span></button></div></div><button id="reset" class="reset-button" title="回到初始视角 · R"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9a8 8 0 1 1 0 7M4 3v6h6"/></svg><span>重置视角</span></button></div>
+      <div class="console-bottom mono"><span>A REAL-TIME EXPLORATION OF IMPERMANENCE</span><span id="render-status"><i></i> LIVE RENDER</span><span class="key-hint">SPACE 暂停 <b>·</b> H 隐藏界面</span></div>
+    </footer>
+  </div>
+  <button id="show-ui" hidden aria-label="显示界面">显示界面 · H</button>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <dialog id="story-dialog"><button class="dialog-close icon-button" aria-label="关闭">×</button><div id="story-content"></div></dialog>
+  <dialog id="about-dialog"><button class="dialog-close icon-button" aria-label="关闭">×</button><span class="eyebrow">ABOUT THE EXPERIENCE</span><h2>终点，也是起点。</h2><p>这里没有倒计时。你正漂浮在宇宙的最后一刻，一座不再计时的星仪，保存着万物最后的回声。</p><p>拖动改变观测角度，滚轮穿行远近。暂停，看看永恒的样子；倒流，让散落的遗迹重新相遇。找到三枚记忆碎片，再为这个宇宙留下一次新生。</p><dl class="control-list"><div><dt>鼠标拖动 / 单指滑动</dt><dd>环绕观测</dd></div><div><dt>滚轮 / 双指缩放</dt><dd>靠近或远离</dd></div><div><dt>点击星核</dt><dd>释放引力回声</dd></div><div><dt>空格 / R / H</dt><dd>暂停 / 归位 / 隐藏界面</dd></div></dl><p class="colophon mono">THREE.JS · PROCEDURAL WORLD · GENERATIVE SOUND<br>一件虚构宇宙的互动艺术作品，非天体物理模拟。<br>场景、材质、星尘与声音均实时生成。</p></dialog>
+  <noscript><div class="no-script">这件作品需要 JavaScript 才能点亮宇宙。请在浏览器中启用 JavaScript 后刷新。</div></noscript>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

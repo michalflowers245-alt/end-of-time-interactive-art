@@ -1,0 +1,1051 @@
+{
+  "generatedAt": "2026-12-08T02:06:09.254Z",
+  "url": "http://127.0.0.1:5279",
+  "browser": "158.0.8127.108",
+  "conditions": {
+    "headless": true,
+    "device": "Actual renderer recorded by the live WebGL probe below",
+    "mobile": "Chrome viewport and touch emulation, not a physical phone"
+  },
+  "checks": [
+    {
+      "name": "WebGL2 hardware capability",
+      "status": "passed",
+      "durationMs": 321,
+      "evidence": {
+        "webgl2": true,
+        "renderer": "ANGLE (Apple Metal hardware renderer)"
+      }
+    },
+    {
+      "name": "First render: genuine WebGL, stable canvas, no errors",
+      "status": "passed",
+      "durationMs": 4663,
+      "evidence": {
+        "before": {
+          "ready": true,
+          "frames": 57,
+          "time": 34.96261200002378,
+          "age": 0.3803080358400079,
+          "rebirthActive": false,
+          "camera": [
+            0,
+            1.500000000000001,
+            15.6
+          ],
+          "renderer": "WebKit WebGL",
+          "drawCalls": 1,
+          "quality": "high",
+          "webgl": 2,
+          "rate": 1,
+          "paused": false,
+          "mode": "home",
+          "discovered": [],
+          "pulseCount": 0,
+          "sound": false,
+          "reducedMotion": false
+        },
+        "after": {
+          "ready": true,
+          "frames": 79,
+          "time": 35.32921200002376,
+          "age": 0.380425347840008,
+          "rebirthActive": false,
+          "camera": [
+            0,
+            1.500000000000001,
+            15.6
+          ],
+          "renderer": "WebKit WebGL",
+          "drawCalls": 1,
+          "quality": "high",
+          "webgl": 2,
+          "rate": 1,
+          "paused": false,
+          "mode": "home",
+          "discovered": [],
+          "pulseCount": 0,
+          "sound": false,
+          "reducedMotion": false
+        },
+        "layout": {
+          "viewport": {
+            "width": 1440,
+            "height": 1000
+          },
+          "overflow": false,
+          "canvas": {
+            "x": 0,
+            "y": 0,
+            "width": 1440,
+            "height": 1000,
+            "top": 0,
+            "right": 1440,
+            "bottom": 1000,
+            "left": 0
+          },
+          "loading": "0",
+          "fallback": false,
+          "controls": [
+            {
+              "id": "pause",
+              "x": 111.359375,
+              "y": 872,
+              "width": 44,
+              "height": 44,
+              "inBounds": true
+            },
+            {
+              "id": "reverse",
+              "x": 63.359375,
+              "y": 872,
+              "width": 44,
+              "height": 44,
+              "inBounds": true
+            },
+            {
+              "id": "epoch",
+              "x": 246.359375,
+              "y": 872,
+              "width": 1003.28125,
+              "height": 28,
+              "inBounds": true
+            },
+            {
+              "id": "reset",
+              "x": 1281.640625,
+              "y": 881.5,
+              "width": 95,
+              "height": 44,
+              "inBounds": true
+            },
+            {
+              "id": "rebirth",
+              "x": 1252.671875,
+              "y": 795,
+              "width": 123.96875,
+              "height": 44,
+              "inBounds": true
+            },
+            {
+              "id": "memories",
+              "x": 63.359375,
+              "y": 795,
+              "width": 151.0625,
+              "height": 44,
+              "inBounds": true
+            },
+            {
+              "id": "sound",
+              "x": 1274.640625,
+              "y": 29.5,
+              "width": 44,
+              "height": 44,
+              "inBounds": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Desktop time controls, native keys, orbit, zoom and reset",
+      "status": "passed",
+      "durationMs": 8679,
+      "evidence": {
+        "paused": {
+          "ready": true,
+          "frames": 91,
+          "time": 35.44489999999991,
+          "age": 0.3804623680000003,
+          "rebirthActive": false,
+          "camera": [
+            0,
+            1.500000000000001,
+            15.6
+          ],
+          "renderer": "WebKit WebGL",
+          "drawCalls": 1,
+          "quality": "high",
+          "webgl": 2,
+          "rate": 1,
+          "paused": true,
+          "mode": "home",
+          "discovered": [],
+          "pulseCount": 0,
+          "sound": false,
+          "reducedMotion": false
+        },
+        "reverse": {
+          "ready": true,
+          "frames": 113,
+          "time": 35.47819999999991,
+          "age": 0.38047302400000027,
+          "rebirthActive": false,
+          "camera": [
+            0,
+            1.500000000000001,
+            15.6
+          ],
+          "renderer": "WebKit WebGL",
+          "drawCalls": 1,
+          "quality": "high",
+          "webgl": 2,
+          "rate": -1,
+          "paused": false,
+          "mode": "home",
+          "discovered": [],
+          "pulseCount": 0,
+          "sound": false,
+          "reducedMotion": false
+        },
+        "reversed": {
+          "ready": true,
+          "frames": 134,
+          "time": 35.12819999999993,
+          "age": 0.38036102400000016,
+          "rebirthActive": false,
+          "camera": [
+            0,
+            1.500000000000001,
+            15.6
+          ],
+          "renderer": "WebKit WebGL",
+          "drawCalls": 1,
+          "quality": "high",
+          "webgl": 2,
+          "rate": -1,
+          "paused": false,
+          "mode": "home",
+          "discovered": [],
+          "pulseCount": 0,
+          "sound": false,
+          "reducedMotion": false
+        },
+        "cameraBefore": [
+          0,
+          1.320000000000001,
+          13.728
+        ],
+        "cameraAfter": [
+          -7.83146968172469,
+          4.468547193681854,
+          10.435542755509413
+        ],
+        "zoomed": [
+          -7.235603910333477,
+          4.109600065919621,
+          8.87059722861667
+        ]
+      }
+    },
+    {
+      "name": "Keyboard modal focus and memory archive",
+      "status": "passed",
+      "durationMs": 2154,
+      "evidence": {
+        "aboutFocusRestored": true,
+        "memoryArchiveOpened": true
+      }
+    },
+    {
+      "name": "Star-core raycast, drag discrimination and rebirth",
+      "status": "passed",
+      "durationMs": 7126,
+      "evidence": {
+        "firstPulseCount": 0,
+        "pulsed": 1,
+        "during": {
+          "ready": true,
+          "frames": 160,
+          "time": 75.70799065767967,
+          "age": 0.8411998961964409,
+          "rebirthActive": true,
+          "camera": [
+            -5.558213083004876,
+            0.08181132252947042,
+            14.6529715154101
+          ],
+          "renderer": "WebKit WebGL",
+          "drawCalls": 1,
+          "quality": "high",
+          "webgl": 2,
+          "rate": 1,
+          "paused": false,
+          "mode": "home",
+          "discovered": [],
+          "pulseCount": 1,
+          "sound": false,
+          "reducedMotion": false
+        },
+        "frozen": {
+          "ready": true,
+          "frames": 163,
+          "time": 74.7404576234379,
+          "age": 0.83044952914931,
+          "rebirthActive": true,
+          "camera": [
+            -5.591231596425623,
+            0.07298314812951952,
+            14.640450904778215
+          ],
+          "renderer": "WebKit WebGL",
+          "drawCalls": 1,
+          "quality": "high",
+          "webgl": 2,
+          "rate": 1,
+          "paused": true,
+          "mode": "home",
+          "discovered": [],
+          "pulseCount": 1,
+          "sound": false,
+          "reducedMotion": false
+        },
+        "reversingRebirth": {
+          "ready": true,
+          "frames": 208,
+          "time": 80.34034706730105,
+          "age": 0.8926705229700117,
+          "rebirthActive": true,
+          "camera": [
+            -5.7552961537651175,
+            0.028996290416837753,
+            14.57689011406751
+          ],
+          "renderer": "WebKit WebGL",
+          "drawCalls": 1,
+          "quality": "high",
+          "webgl": 2,
+          "rate": -1,
+          "paused": false,
+          "mode": "home",
+          "discovered": [],
+          "pulseCount": 1,
+          "sound": false,
+          "reducedMotion": false
+        },
+        "after": {
+          "ready": true,
+          "frames": 411,
+          "time": 7.199999999999997,
+          "age": 0.07999999999999996,
+          "rebirthActive": false,
+          "camera": [
+            -5.7692217528439125,
+            0.025253297673060802,
+            14.57139123891296
+          ],
+          "renderer": "WebKit WebGL",
+          "drawCalls": 1,
+          "quality": "high",
+          "webgl": 2,
+          "rate": 1,
+          "paused": false,
+          "mode": "home",
+          "discovered": [],
+          "pulseCount": 1,
+          "sound": false,
+          "reducedMotion": false
+        }
+      }
+    },
+    {
+      "name": "Discover all three relics through focus and actual marker clicks",
+      "status": "passed",
+      "durationMs": 6768,
+      "evidence": {
+        "discoverySteps": [
+          [
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        "allThree": true
+      }
+    },
+    {
+      "name": "Audio opt-in and repeated toggle",
+      "status": "passed",
+      "durationMs": 2075,
+      "evidence": {
+        "defaultSilent": true,
+        "userActivated": true,
+        "offRestored": true,
+        "subjectiveListening": "not verified"
+      }
+    },
+    {
+      "name": "Reduced motion pauses time and preserves manual exploration",
+      "status": "passed",
+      "durationMs": 3164,
+      "evidence": {
+        "before": {
+          "ready": true,
+          "frames": 88,
+          "time": 34,
+          "age": 0.38,
+          "rebirthActive": false,
+          "camera": [
+            0,
+            1.500000000000001,
+            15.6
+          ],
+          "renderer": "WebKit WebGL",
+          "drawCalls": 1,
+          "quality": "high",
+          "webgl": 2,
+          "rate": 1,
+          "paused": true,
+          "mode": "home",
+          "discovered": [],
+          "pulseCount": 0,
+          "sound": false,
+          "reducedMotion": true
+        },
+        "after": {
+          "ready": true,
+          "frames": 173,
+          "time": 7.200000000000001,
+          "age": 0.08000000000000002,
+          "rebirthActive": false,
+          "camera": [
+            0,
+            1.320000000000001,
+            13.728
+          ],
+          "renderer": "WebKit WebGL",
+          "drawCalls": 1,
+          "quality": "high",
+          "webgl": 2,
+          "rate": 1,
+          "paused": true,
+          "mode": "explore",
+          "discovered": [],
+          "pulseCount": 0,
+          "sound": false,
+          "reducedMotion": true
+        }
+      }
+    },
+    {
+      "name": "Responsive viewport and portrait/landscape composition",
+      "status": "passed",
+      "durationMs": 4648,
+      "evidence": [
+        {
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "overflow": false,
+          "canvas": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 844,
+            "top": 0,
+            "right": 390,
+            "bottom": 844,
+            "left": 0
+          },
+          "loading": "0",
+          "fallback": false,
+          "controls": [
+            {
+              "id": "pause",
+              "x": 68,
+              "y": 728,
+              "width": 44,
+              "height": 44,
+              "inBounds": true
+            },
+            {
+              "id": "reverse",
+              "x": 24,
+              "y": 728,
+              "width": 44,
+              "height": 44,
+              "inBounds": true
+            },
+            {
+              "id": "epoch",
+              "x": 124,
+              "y": 728,
+              "width": 186,
+              "height": 28,
+              "inBounds": true
+            },
+            {
+              "id": "reset",
+              "x": 322,
+              "y": 738.5,
+              "width": 44,
+              "height": 44,
+              "inBounds": true
+            },
+            {
+              "id": "rebirth",
+              "x": 257.015625,
+              "y": 665,
+              "width": 108.984375,
+              "height": 44,
+              "inBounds": true
+            },
+            {
+              "id": "memories",
+              "x": 24,
+              "y": 665,
+              "width": 133.78125,
+              "height": 44,
+              "inBounds": true
+            },
+            {
+              "id": "sound",
+              "x": 322,
+              "y": 18.5,
+              "width": 44,
+              "height": 44,
+              "inBounds": true
+            }
+          ]
+        },
+        {
+          "viewport": {
+            "width": 320,
+            "height": 740
+          },
+          "overflow": false,
+          "canvas": {
+            "x": 0,
+            "y": 0,
+            "width": 320,
+            "height": 740,
+            "top": 0,
+            "right": 320,
+            "bottom": 740,
+            "left": 0
+          },
+          "loading": "0",
+          "fallback": false,
+          "controls": [
+            {
+              "id": "pause",
+              "x": 62,
+              "y": 624,
+              "width": 44,
+              "height": 44,
+              "inBounds": true
+            },
+            {
+              "id": "reverse",
+              "x": 18,
+              "y": 624,
+              "width": 44,
+              "height": 44,
+              "inBounds": true
+            },
+            {
+              "id": "epoch",
+              "x": 118,
+              "y": 624,
+              "width": 128,
+              "height": 28,
+              "inBounds": true
+            },
+            {
+              "id": "reset",
+              "x": 258,
+              "y": 634.5,
+              "width": 44,
+              "height": 44,
+              "inBounds": true
+            },
+            {
+              "id": "rebirth",
+              "x": 198.484375,
+              "y": 561,
+              "width": 103.515625,
+              "height": 44,
+              "inBounds": true
+            },
+            {
+              "id": "memories",
+              "x": 18,
+              "y": 561,
+              "width": 129.546875,
+              "height": 44,
+              "inBounds": true
+            },
+            {
+              "id": "sound",
+              "x": 258,
+              "y": 18.5,
+              "width": 44,
+              "height": 44,
+              "inBounds": true
+            }
+          ]
+        },
+        {
+          "viewport": {
+            "width": 768,
+            "height": 1024
+          },
+          "overflow": false,
+          "canvas": {
+            "x": 0,
+            "y": 0,
+            "width": 768,
+            "height": 1024,
+            "top": 0,
+            "right": 768,
+            "bottom": 1024,
+            "left": 0
+          },
+          "loading": "0",
+          "fallback": false,
+          "controls": [
+            {
+              "id": "pause",
+              "x": 68,
+              "y": 908,
+              "width": 44,
+              "height": 44,
+              "inBounds": true
+            },
+            {
+              "id": "reverse",
+              "x": 24,
+              "y": 908,
+              "width": 44,
+              "height": 44,
+              "inBounds": true
+            },
+            {
+              "id": "epoch",
+              "x": 124,
+              "y": 908,
+              "width": 564,
+              "height": 28,
+              "inBounds": true
+            },
+            {
+              "id": "reset",
+              "x": 700,
+              "y": 918.5,
+              "width": 44,
+              "height": 44,
+              "inBounds": true
+            },
+            {
+              "id": "rebirth",
+              "x": 635.015625,
+              "y": 845,
+              "width": 108.984375,
+              "height": 44,
+              "inBounds": true
+            },
+            {
+              "id": "memories",
+              "x": 24,
+              "y": 845,
+              "width": 133.78125,
+              "height": 44,
+              "inBounds": true
+            },
+            {
+              "id": "sound",
+              "x": 700,
+              "y": 18.5,
+              "width": 44,
+              "height": 44,
+              "inBounds": true
+            }
+          ]
+        },
+        {
+          "viewport": {
+            "width": 844,
+            "height": 390
+          },
+          "overflow": false,
+          "canvas": {
+            "x": 0,
+            "y": 0,
+            "width": 844,
+            "height": 390,
+            "top": 0,
+            "right": 844,
+            "bottom": 390,
+            "left": 0
+          },
+          "loading": "0",
+          "fallback": false,
+          "controls": [
+            {
+              "id": "pause",
+              "x": 85.125,
+              "y": 289,
+              "width": 44,
+              "height": 44,
+              "inBounds": true
+            },
+            {
+              "id": "reverse",
+              "x": 37.125,
+              "y": 289,
+              "width": 44,
+              "height": 44,
+              "inBounds": true
+            },
+            {
+              "id": "epoch",
+              "x": 220.125,
+              "y": 289,
+              "width": 459.75,
+              "height": 28,
+              "inBounds": true
+            },
+            {
+              "id": "reset",
+              "x": 711.875,
+              "y": 298.5,
+              "width": 95,
+              "height": 44,
+              "inBounds": true
+            },
+            {
+              "id": "rebirth",
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "inBounds": true
+            },
+            {
+              "id": "memories",
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "inBounds": true
+            },
+            {
+              "id": "sound",
+              "x": 704.875,
+              "y": 10,
+              "width": 44,
+              "height": 44,
+              "inBounds": true
+            }
+          ]
+        },
+        {
+          "viewport": {
+            "width": 1366,
+            "height": 768
+          },
+          "overflow": false,
+          "canvas": {
+            "x": 0,
+            "y": 0,
+            "width": 1366,
+            "height": 768,
+            "top": 0,
+            "right": 1366,
+            "bottom": 768,
+            "left": 0
+          },
+          "loading": "0",
+          "fallback": false,
+          "controls": [
+            {
+              "id": "pause",
+              "x": 108.09375,
+              "y": 661,
+              "width": 44,
+              "height": 44,
+              "inBounds": true
+            },
+            {
+              "id": "reverse",
+              "x": 60.09375,
+              "y": 661,
+              "width": 44,
+              "height": 44,
+              "inBounds": true
+            },
+            {
+              "id": "epoch",
+              "x": 243.09375,
+              "y": 661,
+              "width": 935.8125,
+              "height": 28,
+              "inBounds": true
+            },
+            {
+              "id": "reset",
+              "x": 1210.90625,
+              "y": 670.5,
+              "width": 95,
+              "height": 44,
+              "inBounds": true
+            },
+            {
+              "id": "rebirth",
+              "x": 1181.9375,
+              "y": 602,
+              "width": 123.96875,
+              "height": 44,
+              "inBounds": true
+            },
+            {
+              "id": "memories",
+              "x": 60.09375,
+              "y": 602,
+              "width": 151.0625,
+              "height": 44,
+              "inBounds": true
+            },
+            {
+              "id": "sound",
+              "x": 1203.90625,
+              "y": 17.5,
+              "width": 44,
+              "height": 44,
+              "inBounds": true
+            }
+          ]
+        },
+        {
+          "viewport": {
+            "width": 1920,
+            "height": 1080
+          },
+          "overflow": false,
+          "canvas": {
+            "x": 0,
+            "y": 0,
+            "width": 1920,
+            "height": 1080,
+            "top": 0,
+            "right": 1920,
+            "bottom": 1080,
+            "left": 0
+          },
+          "loading": "0",
+          "fallback": false,
+          "controls": [
+            {
+              "id": "pause",
+              "x": 128,
+              "y": 944,
+              "width": 44,
+              "height": 44,
+              "inBounds": true
+            },
+            {
+              "id": "reverse",
+              "x": 80,
+              "y": 944,
+              "width": 44,
+              "height": 44,
+              "inBounds": true
+            },
+            {
+              "id": "epoch",
+              "x": 263,
+              "y": 944,
+              "width": 1450,
+              "height": 28,
+              "inBounds": true
+            },
+            {
+              "id": "reset",
+              "x": 1745,
+              "y": 953.5,
+              "width": 95,
+              "height": 44,
+              "inBounds": true
+            },
+            {
+              "id": "rebirth",
+              "x": 1716.03125,
+              "y": 867,
+              "width": 123.96875,
+              "height": 44,
+              "inBounds": true
+            },
+            {
+              "id": "memories",
+              "x": 80,
+              "y": 867,
+              "width": 151.0625,
+              "height": 44,
+              "inBounds": true
+            },
+            {
+              "id": "sound",
+              "x": 1738,
+              "y": 29.5,
+              "width": 44,
+              "height": 44,
+              "inBounds": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Touch orbit and pinch on mobile",
+      "status": "passed",
+      "durationMs": 5207,
+      "evidence": {
+        "before": [
+          0,
+          1.3199999999999987,
+          20.68
+        ],
+        "orbited": [
+          -6.6778640031485414,
+          3.0289646121988274,
+          19.381339110946392
+        ],
+        "zoomed": [
+          -4.4656085191482,
+          1.970891410161764,
+          11.981476939568307
+        ],
+        "device": "Chrome touch emulation"
+      }
+    },
+    {
+      "name": "WebGL context loss is recoverable",
+      "status": "passed",
+      "durationMs": 2016,
+      "evidence": {
+        "contextLost": true,
+        "fallbackDisplayed": true,
+        "reloadRecovered": true
+      }
+    },
+    {
+      "name": "Hardware frame pacing sample",
+      "status": "passed",
+      "durationMs": 23534,
+      "evidence": {
+        "samples": [
+          {
+            "viewport": {
+              "width": 1440,
+              "height": 1000
+            },
+            "frames": 601,
+            "medianFrameMs": 16.699999999999818,
+            "p95FrameMs": 16.799999999999727,
+            "averageFrameMs": 16.665890183028264,
+            "averageFPS": 60.00279547133652,
+            "rendererState": {
+              "ready": true,
+              "frames": 689,
+              "time": 45.433865999999284,
+              "age": 0.38365883712000115,
+              "rebirthActive": false,
+              "camera": [
+                0,
+                1.500000000000001,
+                15.6
+              ],
+              "renderer": "WebKit WebGL",
+              "drawCalls": 1,
+              "quality": "high",
+              "webgl": 2,
+              "rate": 1,
+              "paused": false,
+              "mode": "home",
+              "discovered": [],
+              "pulseCount": 0,
+              "sound": false,
+              "reducedMotion": false
+            }
+          },
+          {
+            "viewport": {
+              "width": 390,
+              "height": 844
+            },
+            "frames": 601,
+            "medianFrameMs": 16.699999999999818,
+            "p95FrameMs": 16.700000000000728,
+            "averageFrameMs": 16.666056572379365,
+            "averageFPS": 60.00219641983568,
+            "rendererState": {
+              "ready": true,
+              "frames": 689,
+              "time": 45.41859999997547,
+              "age": 0.3836539519999944,
+              "rebirthActive": false,
+              "camera": [
+                0,
+                1.4999999999999984,
+                23.5
+              ],
+              "renderer": "WebKit WebGL",
+              "drawCalls": 1,
+              "quality": "high",
+              "webgl": 2,
+              "rate": 1,
+              "paused": false,
+              "mode": "home",
+              "discovered": [],
+              "pulseCount": 0,
+              "sound": false,
+              "reducedMotion": false
+            }
+          }
+        ],
+        "note": "Local hardware rendering, no network or CPU throttling; not a real-user performance claim."
+      }
+    },
+    {
+      "name": "WebGL unavailable: honest usable fallback",
+      "status": "passed",
+      "durationMs": 830,
+      "evidence": {
+        "fallback": true,
+        "retryVisible": true
+      }
+    },
+    {
+      "name": "JavaScript disabled: instructions remain visible",
+      "status": "passed",
+      "durationMs": 671,
+      "evidence": {
+        "noScriptMessage": true
+      }
+    }
+  ],
+  "screenshots": [
+    "desktop-artwork.png",
+    "desktop-exploring.png",
+    "memory-archive.png",
+    "rebirth.png",
+    "all-memories-recovered.png",
+    "mobile-artwork.png",
+    "landscape-artwork.png",
+    "webgl-fallback.png"
+  ],
+  "unverified": [
+    "Physical mobile devices",
+    "Subjective sound listening",
+    "Non-Chromium browsers"
+  ],
+  "status": "passed"
+}

@@ -1,0 +1,177 @@
+{
+  "date": "2026-11-09",
+  "scope": "仅复核独立审查的五项问题，生产 dist 本地预览；不重复全矩阵",
+  "url": "http://127.0.0.1:5178/",
+  "checks": [
+    {
+      "id": "隐藏介绍不接受键盘焦点",
+      "status": "通过",
+      "evidence": {
+        "immediate": {
+          "inert": true,
+          "focus": "universe"
+        },
+        "tabSequence": [
+          "sound",
+          "fullscreen",
+          "return-home",
+          "探索记忆碎片一：最后的钟摆",
+          "探索记忆碎片二：无声的档案",
+          "memories",
+          "rebirth",
+          "reverse",
+          "pause",
+          "epoch",
+          null,
+          null,
+          null,
+          "reset"
+        ],
+        "homeRestoresIntro": true
+      }
+    },
+    {
+      "id": "重生尊重暂停与倒流",
+      "status": "通过",
+      "evidence": {
+        "heldStart": {
+          "ready": true,
+          "frames": 41,
+          "time": 33.39472585115248,
+          "age": 0.37105250945724977,
+          "rebirthActive": true,
+          "camera": [
+            0,
+            1.500000000000001,
+            15.6
+          ],
+          "renderer": "WebKit WebGL",
+          "drawCalls": 1,
+          "quality": "high",
+          "webgl": 2,
+          "rate": 1,
+          "paused": true,
+          "mode": "home",
+          "discovered": [],
+          "pulseCount": 0,
+          "sound": false,
+          "reducedMotion": false
+        },
+        "heldEnd": {
+          "ready": true,
+          "frames": 287,
+          "time": 33.39472585115248,
+          "age": 0.37105250945724977,
+          "rebirthActive": true,
+          "camera": [
+            0,
+            1.500000000000001,
+            15.6
+          ],
+          "renderer": "WebKit WebGL",
+          "drawCalls": 1,
+          "quality": "high",
+          "webgl": 2,
+          "rate": 1,
+          "paused": true,
+          "mode": "home",
+          "discovered": [],
+          "pulseCount": 0,
+          "sound": false,
+          "reducedMotion": false
+        },
+        "completed": {
+          "ready": true,
+          "frames": 490,
+          "time": 7.200000000000001,
+          "age": 0.08000000000000002,
+          "rebirthActive": false,
+          "camera": [
+            0,
+            1.500000000000001,
+            15.6
+          ],
+          "renderer": "WebKit WebGL",
+          "drawCalls": 1,
+          "quality": "high",
+          "webgl": 2,
+          "rate": 1,
+          "paused": false,
+          "mode": "home",
+          "discovered": [],
+          "pulseCount": 0,
+          "sound": false,
+          "reducedMotion": false
+        },
+        "reversed": {
+          "ready": true,
+          "frames": 562,
+          "time": 7.200961920000001,
+          "age": 0.08001068800000001,
+          "rebirthActive": false,
+          "camera": [
+            0,
+            1.500000000000001,
+            15.6
+          ],
+          "renderer": "WebKit WebGL",
+          "drawCalls": 1,
+          "quality": "high",
+          "webgl": 2,
+          "rate": -1,
+          "paused": false,
+          "mode": "home",
+          "discovered": [],
+          "pulseCount": 0,
+          "sound": false,
+          "reducedMotion": false
+        }
+      }
+    },
+    {
+      "id": "减少动态探索立即定位",
+      "status": "通过",
+      "evidence": {
+        "before": [
+          0,
+          1.500000000000001,
+          15.6
+        ],
+        "immediate": [
+          0,
+          1.320000000000001,
+          13.728
+        ],
+        "after": [
+          0,
+          1.320000000000001,
+          13.728
+        ],
+        "rebirthEndsPaused": true
+      }
+    },
+    {
+      "id": "图形故障暂停声音且不被恢复事件重开",
+      "status": "通过",
+      "evidence": {
+        "audio": "suspended",
+        "fallback": true,
+        "ready": false
+      }
+    },
+    {
+      "id": "后期 Pass 单独释放",
+      "status": "通过",
+      "evidence": {
+        "method": "只读源码核对",
+        "sourceHash": "06f4554aede135bb5bfe1fcab9d9a4b78a78c7ba642fc1d89b297c7f315f774e",
+        "actual": "scene资源后先逐项pass.dispose，再composer.dispose与renderer.dispose",
+        "limit": "未使用GPU显存遥测；不声称已测得显存归零",
+        "composerOwnDispose": "\tdispose() {\n\n\t\tthis.renderTarget1.dispose();\n\t\tthis.renderTarget2.dispose();\n\n\t\tthis.copyPass.dispose();\n\n\t}\n\n}\n\nexport { EffectComposer };\n"
+      }
+    }
+  ],
+  "errors": [],
+  "browser": "156.0.8078.80",
+  "passed": true
+}
